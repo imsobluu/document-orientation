@@ -1,4 +1,5 @@
 ---
+license: apache-2.0
 library_name: onnx
 pipeline_tag: image-classification
 tags:
@@ -44,3 +45,7 @@ The repository contains a training summary and inference artifacts. Training dat
 Training used internally prepared examples. The exported classifier operates on the preprocessed input described above.
 
 [GitHub project](https://github.com/imsobluu/document-orientation)
+
+## License
+
+The code and model weights are licensed under the [Apache License 2.0](https://huggingface.co/imsobluu/document-orientation/blob/main/LICENSE). Third-party materials retain their respective licenses.
