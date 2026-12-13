@@ -1,0 +1,11 @@
+{
+  "status": "experimental",
+  "evaluation": "368/380 on the internal holdout. The prediction describes observed rotation.",
+  "variants": {
+    "fp32": {
+      "bytes": 188079,
+      "graph_sha256": "072cb0a46d5a6317aa19a1965e55104d3ae292a15dd249576f64f19e27f2036e",
+      "source_sha256": "8eba0baa797698e65d31c4d3e93a21b14ee743c022534984d5c66393417b29f6"
+    }
+  }
+}

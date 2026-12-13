@@ -1,0 +1,13 @@
+{
+  "kind": "class",
+  "variants": {
+    "fp32": "models/document-orientation-fp32.onnx"
+  },
+  "labels": [
+    0,
+    90,
+    180,
+    270
+  ],
+  "threshold": null
+}
